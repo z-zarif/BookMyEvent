@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Change this if your backend runs on a different port.
-const BASE_URL = 'http://localhost:5000';
+const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
 const client = axios.create({ baseURL: BASE_URL });
 
