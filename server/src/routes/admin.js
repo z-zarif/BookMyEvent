@@ -166,6 +166,7 @@ router.post("/add-money-requests/:id/approve", async (req, res) => {
         [req.params.id],
       );
       await client.query("ROLLBACK");
+      
       if (existing.rows.length === 0) {
         return res.status(404).json({ error: "Request not found" });
       }
