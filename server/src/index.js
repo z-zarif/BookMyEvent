@@ -54,6 +54,8 @@ app.listen(PORT, () => {
 app.use(cors({
   origin: [
     "https://book-my-event-eosin.vercel.app",
-    "http://localhost:5173"
+    "https://book-my-event-ijcj.vercel.app",
+    "http://localhost:5173",
+    "http://localhost:5174"
   ]
 }));
